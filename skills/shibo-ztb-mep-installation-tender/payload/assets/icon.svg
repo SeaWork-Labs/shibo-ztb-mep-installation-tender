@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14344F"/>
+      <stop offset="1" stop-color="#2E6A8E"/>
+    </linearGradient>
+  </defs>
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#3E7CA8"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#6BA7D0"/>
+
+  <!-- industry symbol: gear (mechanical) with lightning bolt (electrical) = MEP -->
+  <g fill="#F5A623">
+    <circle cx="512" cy="455" r="178"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(0 512 455)"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(45 512 455)"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(90 512 455)"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(135 512 455)"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(180 512 455)"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(225 512 455)"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(270 512 455)"/>
+    <rect x="489" y="220" width="46" height="72" rx="10" transform="rotate(315 512 455)"/>
+  </g>
+  <!-- gear center hole (shows base through) -->
+  <circle cx="512" cy="455" r="96" fill="#1F4E70"/>
+  <!-- lightning bolt (electrical) -->
+  <path d="M540 370 L470 480 L512 480 L486 560 L556 445 L514 445 Z" fill="#FFFFFF"/>
+
+  <!-- duct / piping (installation) -->
+  <g fill="#8FC7E8">
+    <rect x="250" y="790" width="524" height="46" rx="14"/>
+    <rect x="250" y="770" width="36" height="86" rx="10"/>
+    <rect x="738" y="770" width="36" height="86" rx="10"/>
+  </g>
+</svg>
